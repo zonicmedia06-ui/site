@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wilmington Website Redesign That Starts With an Old Invoice | Website Strategy</title>
+  <meta name="description" content="A cabinet shop uses completed orders to build a website brief. A practical method for choosing projects, creating useful navigation and testing whether the redesign preserves important routes." />
+  <meta name="keywords" content="Web Design, Business, Search Visibility, Customer Research, Wilmington, wilmington seo and web design agency, wilmington delaware seo" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 16px 64px;
+      background-color: var(--bg);
+      color: var(--text-body);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .top-nav {
+      margin-bottom: 16px;
+    }
+
+    .top-nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .top-nav a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    article.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 48px 44px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    header.article-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: var(--text-main);
+      font-size: 34px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subheading {
+      margin: 0 0 14px;
+      color: #475569;
+      font-size: 18px;
+      line-height: 1.55;
+      font-weight: 400;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    figure.hero-figure {
+      margin: 24px 0 0;
+    }
+
+    .hero-image {
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    main h2 {
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      font-size: 24px;
+      line-height: 1.35;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    main p {
+      margin: 0 0 20px;
+    }
+
+    main a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    main a:hover {
+      color: #1e40af;
+    }
+
+    .callout {
+      margin: 36px 0 8px;
+      padding: 20px 24px;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .callout strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .callout p {
+      margin: 0;
+    }
+
+    .tags {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      color: #475569;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    footer.article-footer {
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    footer.article-footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer.article-footer a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 20px 12px 44px;
+        font-size: 17px;
+      }
+
+      article.card {
+        padding: 28px 22px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      main h2 {
+        font-size: 21px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="top-nav" aria-label="Breadcrumb">
+      <a href="index.html">&larr; Back to Articles</a>
+    </nav>
+
+    <article class="card">
+      <header class="article-header">
+        <span class="category-pill">Website Strategy</span>
+        <h1>The Wilmington Website Redesign That Starts With an Old Invoice</h1>
+        <p class="subheading">An old work order can show which pages deserve protection and which new features will actually help customers.</p>
+        <p class="meta">Zonic Media &bull; Wilmington, Delaware &bull; 5 min read</p>
+        <figure class="hero-figure">
+          <img src="Article112.jpg" alt="A cabinetmaker reviews work orders near a laptop in a workshop." class="hero-image" />
+          <figcaption>An older order can reveal details a customer needs long before asking for a quote.</figcaption>
+        </figure>
+      </header>
+
+      <main>
+        <p>Somewhere in the back office of a Wilmington cabinet shop is an invoice for two narrow drawers, a replacement door and a strip of trim that took most of an afternoon to match. It was a modest job. The customer came back the following year for a kitchen.</p>
+        <p>The shop is about to replace its website. On the proposed homepage there are six photographs of finished kitchens, a portrait of the owner and a button inviting visitors to plan a renovation. A person looking for help with a broken drawer would have little reason to stay.</p>
+        <p>Should the shop give that person a reason? The invoice alone cannot answer the question. It can tell the owner where to begin looking.</p>
+
+        <h2>Choose a sample that includes unremarkable work</h2>
+        <p>Ask the bookkeeper for a mix of closed jobs from the last year. Include a few favorites, several ordinary orders and some projects the shop would hesitate to take again. Look at the original request alongside the final invoice wherever possible.</p>
+        <p>Did the customer ask for a repair and end up buying a replacement? Did someone bring in a door because they could not describe a finish over the phone? Did the team spend two unpaid visits establishing whether a small job was possible?</p>
+        <p>Keep personal information in the shop. The design team needs a description of the request, the decision the customer made and the information that helped them make it. There is no need to circulate the original invoice, let alone publish a picture of it.</p>
+        <p>Give each example a practical label. “Match an existing finish” describes a need. “Miscellaneous labor” describes the way an accountant recorded the time. A customer will recognize one of those phrases much sooner than the other.</p>
+
+        <h2>Ask which customers the new site should welcome</h2>
+        <p>The owner may be delighted to take small matching jobs because they fit between installations. The shop foreman might point out that only one person can mix the finish and that person is already booked through June.</p>
+        <p>Work through that disagreement before discussing the homepage. If the shop wants selected repair inquiries, spell out the limits. It might work only on solid wood doors brought to the workshop. It might accept photographs for an initial assessment and reserve a final decision until someone sees the piece.</p>
+        <p>When comparing results for “<a href="https://www.zonicllc.com/services/web-design" target="_blank" rel="sponsored noopener">wilmington seo and web design agency</a>”, ask candidates how they would explain those conditions without burying the invitation to get in touch. A designer could show two routes from the same photograph. One leads to information about matching a single damaged piece. The other leads to a gallery of larger renovations.</p>
+        <p>The best answer depends on the work the shop can take. A beautiful page that fills the inbox with requests for services no longer offered has missed the brief.</p>
+
+        <h2>Bring the customer’s vocabulary to the menu</h2>
+        <p>A person with a loose hinge may talk about the cupboard falling apart. Someone else may ask for refacing when they really want a different color. Search terms and call notes can help an editor spot the gap between familiar language and workshop terminology.</p>
+        <p>Write a short explanation beside a clear photograph. Show how a door differs from a drawer front and where to find identifying details if the manufacturer marked the hardware. Let visitors select “I’m unsure” when a form asks about material.</p>
+        <p>Try the language on a colleague outside the trade. Give them an example, such as a water mark on a door beside the dishwasher, and ask which page they would open. If they choose a page about full kitchen installations, find out what word led them there.</p>
+
+        <h2>Protect pages that customers already pass around</h2>
+        <p>A quiet page can do important work. The shop’s measuring instructions may receive very few visits from search because staff send the address directly to customers after a call. A report limited to search visits could make the page look expendable.</p>
+        <p>Check links in estimate templates, care instructions, printed cards and saved replies. Ask the installation team which pages they pull up on a phone while standing beside a homeowner.</p>
+        <p>For a business researching “<a href="https://www.zonicllc.com/services/delaware/digital-marketing" target="_blank" rel="sponsored noopener">wilmington delaware seo</a>,” preserving those addresses is a useful topic for the first meeting. If an address has to change, <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener">Google’s site migration guidance</a> recommends identifying its relevant replacement and checking that visitors reach the intended page. A vendor such as Zonic Media can include those checks in the scope of a redesign.</p>
+
+        <h2>Decide what a useful photograph must show</h2>
+        <p>A wide shot of a completed room tells a buyer something about the shop’s taste. A close photograph of the junction between old and new wood answers a much harder question about the quality of a match.</p>
+        <p>Get the customer’s permission for the intended use and take photographs under comparable lighting. If the old timber has changed color unevenly, explain what was possible and where the difference remains visible. Avoid promising a perfect match from a photograph alone.</p>
+        <p>Add one sentence about the decision the homeowner faced. A visitor may be weighing the cost of replacing one door against changing a whole run of cabinets. Understanding why another customer chose a particular option is often more helpful than learning the name of the stain.</p>
+
+        <h2>Test the finished website against the original order</h2>
+        <p>Before launch, give a staff member the facts from the drawer repair without revealing where the new pages are. Can they find out whether the shop takes that work, what to photograph and how to arrange an assessment? Test the same task from a saved link on a phone.</p>
+        <p>After launch, keep the next few matching requests together. Compare the information customers provide with what the shop needs to prepare an estimate. If everyone sends a photograph of the outside and the first reply always requests a view of the hinge, the next website edit is already clear.</p>
+        <p>Keep one more question in the follow-up call. Did the customer know whether to bring the whole drawer or only the detached front? The answer may prevent a wasted journey for someone trying to fit a large piece of furniture into a small car.</p>
+        <p>The old invoice can go back in the drawer. It has done more for the redesign than a meeting spent choosing between two shades of blue.</p>
+
+        <aside class="callout">
+          <strong>Disclosure</strong>
+          <p>Prepared for Zonic Media with AI-generated text and illustration. Examples are fictional. General information only. Confirm authorship, rights and disclosures before use.</p>
+        </aside>
+
+        <div class="tags" aria-label="Article tags">
+          <span class="tag">Web Design</span>
+          <span class="tag">Business</span>
+          <span class="tag">Search Visibility</span>
+          <span class="tag">Customer Research</span>
+          <span class="tag">Wilmington</span>
+        </div>
+      </main>
+
+      <footer class="article-footer">
+        <span>Website Strategy &bull; Zonic Media</span>
+        <a href="index.html">View All Articles</a>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
